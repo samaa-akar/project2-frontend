@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>session2</title>
+</head>
+<body>
+    <form method="get" action=""> 
+    <label for="username">Your Name</label>
+    <br>
+    <input type="text" name="username" id="username" placeholder="Enter Your Name" required>
+    <br>
+    <lable for="password"> Your Password </lable>
+    <br>
+    <input type="password" name="password" id="password" placeholder="Enter Your Password" minlength="4" maxlength="9" required>
+    <br>
+    <label for="email"> Your Email </label>
+    <br>
+    <input type="email" name="email" id="email" placeholder="Enter Your Email" required>
+    <br>
+    <input type="checkbox" name="permissions" id="permissions" required>
+    <label for="permissions"> I agree with all permissions </label>
+    <br>
+    <input type="reset">
+    <input type="submit">
+    </form>
+    <hr>
+    <table border="1" width="50%" height="100px">
+        <caption>Degrees of students in math</caption>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Degree</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>1</td>
+            <td rowspan="2">ali</td>
+            <td>95</td>
+        </tr> 
+        <tr>
+            <td>2</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>ahmed</td>
+            <td rowspan="2">92</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>mohamed</td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+            <td colspan="3">&copy;Samaa</td>
+        </tr>
+        </tfoot>
+
+    </table>
+</body>
+</html>
